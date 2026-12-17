@@ -20,13 +20,13 @@ class MainActivity : Activity() {
     private lateinit var playerView: PlayerView
     private lateinit var status: TextView
     private val purple = Color.rgb(126, 75, 190)
-    private val background = Color.rgb(18, 15, 27)
+    private val screenBackgroundColor = Color.rgb(18, 15, 27)
     private val pickerRequest = 4102
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        window.statusBarColor = background
-        window.navigationBarColor = background
+        window.statusBarColor = screenBackgroundColor
+        window.navigationBarColor = screenBackgroundColor
         buildScreen()
     }
 
@@ -34,7 +34,7 @@ class MainActivity : Activity() {
         val root = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             setPadding(22, 26, 22, 18)
-            setBackgroundColor(background)
+            setBackgroundColor(screenBackgroundColor)
             contentDescription = "Layar utama TN Player"
         }
         val heading = TextView(this).apply {
@@ -71,7 +71,7 @@ class MainActivity : Activity() {
             textSize = 16f
             setTextColor(Color.WHITE)
             setPadding(4, 10, 4, 10)
-            liveRegion = View.ACCESSIBILITY_LIVE_REGION_POLITE
+            accessibilityLiveRegion = View.ACCESSIBILITY_LIVE_REGION_POLITE
             contentDescription = text.toString()
         }
         root.addView(status, LinearLayout.LayoutParams(-1, -2))
