@@ -260,14 +260,12 @@ class MainActivity : Activity() {
             text = title
             textSize = 17f
             setTextColor(Color.WHITE)
-            isImportantForAccessibility = false
         })
         card.addView(TextView(this).apply {
             text = description
             textSize = 13f
             setTextColor(Color.LTGRAY)
             setPadding(0, 3, 0, 0)
-            isImportantForAccessibility = false
         })
         content.addView(card, LinearLayout.LayoutParams(-1, -2).apply { bottomMargin = 9 })
     }
